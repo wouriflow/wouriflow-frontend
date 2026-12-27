@@ -1,0 +1,26 @@
+{
+  "app": {
+    "tagline": "Transit dossier management"
+  },
+  "common": {
+    "language": "Language"
+  },
+  "health": {
+    "badge": "Initial diagnostic",
+    "title": "WouriFlow frontend baseline ready",
+    "description": "This page validates the connection to the Spring Boot backend through the Vite proxy, routing, TanStack Query, and FR/EN localization.",
+    "retry": "Refresh",
+    "endpointLabel": "Monitored endpoint",
+    "errorHint": "Make sure PostgreSQL and the Spring Boot backend are running on port 8080.",
+    "status": {
+      "loading": "Checking…",
+      "unreachable": "Unreachable"
+    },
+    "cards": {
+      "stackTitle": "API contract & strict typing",
+      "stackDesc": "Strict TypeScript, React Router, TanStack Query, and npm run gen:api script ready for OpenAPI.",
+      "pwaTitle": "Mobile-first & PWA",
+      "pwaDesc": "Responsive layout starting at 360 px with PWA manifest and auto-updating service worker."
+    }
+  }
+}

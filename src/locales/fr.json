@@ -1,0 +1,26 @@
+{
+  "app": {
+    "tagline": "Gestion des dossiers de transit"
+  },
+  "common": {
+    "language": "Langue"
+  },
+  "health": {
+    "badge": "Diagnostic initial",
+    "title": "Socle frontend WouriFlow opérationnel",
+    "description": "Cette page valide la liaison avec le backend Spring Boot via le proxy Vite, le routage, TanStack Query et la bascule bilingue FR/EN.",
+    "retry": "Actualiser",
+    "endpointLabel": "Endpoint supervisé",
+    "errorHint": "Assurez-vous que PostgreSQL et le backend Spring Boot sont démarrés sur le port 8080.",
+    "status": {
+      "loading": "Vérification…",
+      "unreachable": "Injoignable"
+    },
+    "cards": {
+      "stackTitle": "Contrat API & typage strict",
+      "stackDesc": "TypeScript strict, React Router, TanStack Query et script npm run gen:api prêt pour OpenAPI.",
+      "pwaTitle": "Mobile-first & PWA",
+      "pwaDesc": "Interface responsive dès 360 px avec manifest PWA et service worker auto-mis à jour."
+    }
+  }
+}
